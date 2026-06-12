@@ -29,7 +29,12 @@ for i in range(cantidad_alumnos):
     alumno["telefono"] = input("Ingrese el numero de telefono del alumno: ")
     lista_alumnos.append(alumno)
     
-    print(lista_alumnos)
-
+for alumno in lista_alumnos:
+    print("------------------------------------------------")
+    print(alumno["nombre"])
+    print("------------------------------------------------")
+    print(alumno["direccion"])
+    print("------------------------------------------------")
+    print(alumno["telefono"])
 
 
